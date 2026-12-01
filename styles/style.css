@@ -291,7 +291,7 @@
   line-height: 1.4;
 }
 
-.dialog__form {
+.dialog__actions {
   display: flex;
   justify-content: flex-end;
 }

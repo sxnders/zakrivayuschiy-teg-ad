@@ -4,7 +4,4 @@ const closeButton = dialog.querySelector('[data-dialog-close]');
 
 openButton.addEventListener('click', () => dialog.showModal());
 
-closeButton.addEventListener('click', (evt) => {
-  evt.preventDefault();
-  dialog.close();
-});
+closeButton.addEventListener('click', () => dialog.close());
